@@ -23,7 +23,11 @@ Download the dataset from [Kaggle: Brazilian E-Commerce Public Dataset by Olist]
 | Q6 | Top 3 sellers per state | DENSE_RANK window function |
 
 ## Data model
-[your table map: which table joins to which, on which key]
+- `customers` → `orders` on `customer_id`
+- `orders` → `order_items`, `payments`, `reviews` on `order_id`
+- `order_items` → `products` on `product_id`
+- `order_items` → `sellers` on `seller_id`
+- `products` → `category_translation` on `product_category_name`
 
 Notes:
 - `customer_unique_id` is used for repeat customers (each order gets a new `customer_id`)
