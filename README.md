@@ -5,7 +5,7 @@ SQL analysis of ~100k orders from Olist, a Brazilian e-commerce marketplace (201
 Download the dataset from [Kaggle: Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) and unzip the CSV files into `data/`
 
 ## Key findings
-- **Late delivery hurts reviews:** : late orders average **2.57★** vs **4.29★** for on-time orders (Q4)
+- **Late delivery hurts reviews:** : late orders average **2.57** vs **4.29** for on-time orders (Q4)
 - **North waits much longer:** : RR averages **29.3 days** to deliver compare with **8.7 days** in SP (Q3)
 - **Almost no repeat customers:** : only **3.0%** of customers (2,801 of 93,358) ever ordered again (Q5)
 - **Revenue growth:** : monthly revenue grew ~8×, from **$112k** (Jan 2017) to **$925k** (Jan 2018), peaking at **$988k** in Nov 2017 (Black Friday) (Q1)
